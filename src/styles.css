@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  min-width: 0;
+}
+
+button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #root > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 1rem !important;
+    overflow-x: hidden;
+  }
+
+  #root > div > div {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 18rem !important;
+    padding: 1.35rem !important;
+  }
+
+  #root div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  #root button {
+    gap: 0.35rem !important;
+    padding-left: 0.7rem !important;
+    padding-right: 0.7rem !important;
+    font-size: 0.86rem !important;
+  }
+}
