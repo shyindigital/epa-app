@@ -13,78 +13,78 @@ const DRAIN_COLORS = {
   cognitive:   { bg:"#E0F7FA", accent:"#00ACC1", text:"#006064" },
 };
 const S_ICONS = { executing:"⚡", influencing:"🌟", relating:"🤝", thinking:"🧠" };
-const D_ICONS = { social:"😓", operational:"⚙️", cognitive:"🌀" };
+const D_ICONS = { social:"⏱️", operational:"🧰", cognitive:"📣" };
 
 // 도메인별 한 단어 키워드 + 부연 설명 (언어별)
 const S_KEYWORDS = {
   ko: {
-    executing:   { word:"실행가", desc:"목표를 세우면 끝까지 밀어붙이고, 체계를 만들어 일을 완수할 때 가장 큰 에너지를 얻는 사람입니다." },
-    influencing: { word:"설득가", desc:"사람을 움직이고 방향을 제시하며, 주도적으로 영향을 미칠 때 살아있음을 느끼는 사람입니다." },
-    relating:    { word:"연결자", desc:"사람과의 관계 속에서 신뢰를 쌓고, 타인의 성장을 도울 때 가장 큰 보람을 느끼는 사람입니다." },
-    thinking:    { word:"사색가", desc:"깊이 분석하고 멀리 내다보며, 새로운 개념을 탐구할 때 몰입하는 사람입니다." },
+    executing:   { word:"실행 운영형", desc:"아이디어를 실제 상품, 일정, 루틴으로 바꾸는 힘이 강합니다. 스마트스토어, 디지털 파일 판매, 자동화형 부업처럼 꾸준한 운영이 필요한 일과 잘 맞습니다." },
+    influencing: { word:"콘텐츠 확산형", desc:"생각을 말과 콘텐츠로 풀어내고 사람의 관심을 모으는 데 강점이 있습니다. 숏폼, 블로그, 뉴스레터, 제휴 마케팅처럼 노출과 설득이 중요한 부업과 잘 맞습니다." },
+    relating:    { word:"코칭 커뮤니티형", desc:"사람의 고민을 듣고 신뢰를 쌓으며 변화를 돕는 데 에너지를 얻습니다. 상담, 코칭, 클래스, 커뮤니티 운영형 부업과 잘 맞습니다." },
+    thinking:    { word:"기획 분석형", desc:"정보를 구조화하고 문제를 분석해 전략으로 바꾸는 데 강합니다. 리서치, 노코드 자동화, 데이터 정리, AI 활용 서비스형 부업과 잘 맞습니다." },
   },
   en: {
-    executing:   { word:"The Executor", desc:"Energized by setting goals, building structure, and pushing things through to completion." },
-    influencing: { word:"The Persuader", desc:"Comes alive when leading, motivating others, and steering direction with influence." },
-    relating:    { word:"The Connector", desc:"Finds deep fulfillment in building trust and helping others grow through relationships." },
-    thinking:    { word:"The Thinker", desc:"Thrives on deep analysis, long-term planning, and exploring new ideas." },
+    executing:   { word:"Operations Builder", desc:"Strong at turning ideas into products, routines, and repeatable systems. Fits store operations, digital product sales, and automation-based side hustles." },
+    influencing: { word:"Content Growth Type", desc:"Strong at turning ideas into content and attracting attention. Fits short-form content, blogging, newsletters, and affiliate marketing." },
+    relating:    { word:"Coaching Community Type", desc:"Energized by listening, building trust, and helping others change. Fits coaching, consulting, classes, and community-based side hustles." },
+    thinking:    { word:"Strategy Analyst Type", desc:"Strong at structuring information and turning problems into strategy. Fits research, no-code automation, data organization, and AI-assisted services." },
   },
   ja: {
-    executing:   { word:"実行者", desc:"目標を立てて最後までやり遂げ、体系を作って物事を完遂するときに最もエネルギーを得るタイプです。" },
-    influencing: { word:"説得者", desc:"人を動かし方向性を示し、主導的に影響を与えるときに生き生きするタイプです。" },
-    relating:    { word:"つながり手", desc:"人との関係の中で信頼を築き、他者の成長を助けるときに最もやりがいを感じるタイプです。" },
-    thinking:    { word:"思索家", desc:"深く分析し、長期的な視点を持ち、新しい概念を探求するときに没頭するタイプです。" },
+    executing:   { word:"運営実行型", desc:"アイデアを商品、予定、ルーティンに変える力があります。EC運営、デジタル商品販売、自動化型の副業に向いています。" },
+    influencing: { word:"コンテンツ拡散型", desc:"考えを文章や動画にし、人の関心を集めることが得意です。ショート動画、ブログ、ニュースレター、アフィリエイトに向いています。" },
+    relating:    { word:"コーチング型", desc:"悩みを聞き、信頼を築き、変化を支援することにエネルギーを得ます。コーチング、相談、講座、コミュニティ運営に向いています。" },
+    thinking:    { word:"企画分析型", desc:"情報を整理し、問題を戦略に変えることが得意です。リサーチ、ノーコード自動化、データ整理、AI活用サービスに向いています。" },
   },
   zh: {
-    executing:   { word:"执行者", desc:"设定目标并坚持到底，通过建立体系完成任务时获得最大能量的人。" },
-    influencing: { word:"说服者", desc:"引领他人、激励团队并主导影响力时感到最有活力的人。" },
-    relating:    { word:"连接者", desc:"在人际关系中建立信任、帮助他人成长时感到最有意义的人。" },
-    thinking:    { word:"思考者", desc:"深度分析、长远规划、探索新概念时最容易沉浸其中的人。" },
+    executing:   { word:"运营执行型", desc:"擅长把想法变成产品、流程和稳定节奏。适合网店运营、数字产品销售、自动化型副业。" },
+    influencing: { word:"内容增长型", desc:"擅长把想法表达成内容并吸引关注。适合短视频、博客、通讯、联盟营销等副业。" },
+    relating:    { word:"教练社群型", desc:"通过倾听、建立信任、帮助他人改变来获得动力。适合咨询、教练、线上课程和社群运营。" },
+    thinking:    { word:"策划分析型", desc:"擅长整理信息并把问题转化为策略。适合调研、无代码自动化、数据整理和AI辅助服务。" },
   },
   es: {
-    executing:   { word:"El Ejecutor", desc:"Se energiza estableciendo metas, creando estructura y llevando las cosas hasta el final." },
-    influencing: { word:"El Persuasor", desc:"Cobra vida liderando, motivando a otros y dirigiendo con influencia." },
-    relating:    { word:"El Conector", desc:"Encuentra satisfacción profunda construyendo confianza y ayudando a otros a crecer." },
-    thinking:    { word:"El Pensador", desc:"Prospera con el análisis profundo, la planificación a largo plazo y la exploración de nuevas ideas." },
+    executing:   { word:"Constructor Operativo", desc:"Convierte ideas en productos, rutinas y sistemas repetibles. Encaja con tiendas online, productos digitales y negocios automatizados." },
+    influencing: { word:"Creador de Alcance", desc:"Convierte ideas en contenido y atrae atención. Encaja con videos cortos, blogs, newsletters y marketing de afiliados." },
+    relating:    { word:"Coach Comunitario", desc:"Se energiza escuchando, generando confianza y ayudando a otros a cambiar. Encaja con coaching, consultoría, clases y comunidades." },
+    thinking:    { word:"Analista Estratégico", desc:"Estructura información y convierte problemas en estrategia. Encaja con investigación, automatización no-code, datos y servicios con IA." },
   },
   ar: {
-    executing:   { word:"المُنفِّذ", desc:"يستمد طاقته من تحديد الأهداف وبناء الأنظمة وإنجاز الأمور حتى النهاية." },
-    influencing: { word:"المُقنِع", desc:"يشعر بالحيوية عند القيادة وتحفيز الآخرين وتوجيه التأثير." },
-    relating:    { word:"الرابط", desc:"يجد إشباعاً عميقاً في بناء الثقة ومساعدة الآخرين على النمو." },
-    thinking:    { word:"المُفكِّر", desc:"يزدهر بالتحليل العميق والتخطيط طويل المدى واستكشاف الأفكار الجديدة." },
+    executing:   { word:"منشئ العمليات", desc:"قوي في تحويل الأفكار إلى منتجات وروتين وأنظمة قابلة للتكرار. يناسب المتاجر الرقمية والمنتجات الرقمية والأعمال الجانبية المؤتمتة." },
+    influencing: { word:"نمط نمو المحتوى", desc:"قوي في تحويل الأفكار إلى محتوى وجذب الانتباه. يناسب الفيديوهات القصيرة والمدونات والنشرات والتسويق بالعمولة." },
+    relating:    { word:"نمط التدريب والمجتمع", desc:"يستمد طاقته من الاستماع وبناء الثقة ومساعدة الآخرين على التغيير. يناسب التدريب والاستشارات والدورات والمجتمعات." },
+    thinking:    { word:"نمط التحليل الاستراتيجي", desc:"قوي في تنظيم المعلومات وتحويل المشكلات إلى استراتيجية. يناسب البحث والأتمتة بدون كود وتنظيم البيانات وخدمات الذكاء الاصطناعي." },
   },
 };
 
 const D_KEYWORDS = {
   ko: {
-    social:      { word:"사람 피로", desc:"많은 사람과 어울리거나 감정적으로 대응해야 하는 상황에서 에너지가 가장 많이 빠져나갑니다." },
-    operational: { word:"반복 피로", desc:"단조로운 업무, 행정·서류 작업, 갑작스러운 변화에 적응하는 과정에서 지치는 편입니다." },
-    cognitive:   { word:"과부하 피로", desc:"모호한 결정, 과도한 정보, 완벽해야 한다는 압박 속에서 머리가 가장 빨리 지칩니다." },
+    social:      { word:"시간 제약", desc:"부업에 쓸 수 있는 시간과 체력이 제한적입니다. 짧은 루틴, 예약 발행, 자동화처럼 부담을 작게 쪼개는 방식이 필요합니다." },
+    operational: { word:"기술 장벽", desc:"툴 세팅, 결제, 디자인, 자동화 같은 실행 기술에서 막힐 가능성이 있습니다. 쉬운 도구부터 익히고 템플릿을 활용하는 전략이 좋습니다." },
+    cognitive:   { word:"판매 부담", desc:"노출, 설득, 가격 제안, 고객 응대에서 부담을 느낄 수 있습니다. 얼굴을 드러내지 않는 콘텐츠나 저강도 판매 구조부터 시작하는 편이 안전합니다." },
   },
   en: {
-    social:      { word:"Social Fatigue", desc:"Drained most by extended social interaction or having to respond emotionally to others." },
-    operational: { word:"Routine Fatigue", desc:"Drained by repetitive work, administrative tasks, and sudden unexpected changes." },
-    cognitive:   { word:"Overload Fatigue", desc:"Drained fastest by ambiguous decisions, excess information, and pressure to be perfect." },
+    social:      { word:"Time Constraint", desc:"Your side-hustle time and energy are limited. You need small routines, scheduled publishing, and automation." },
+    operational: { word:"Tool Barrier", desc:"You may get stuck on tools, payments, design, editing, or automation. Start with simple tools and templates." },
+    cognitive:   { word:"Sales Pressure", desc:"Visibility, pricing, persuasion, and customer responses may feel heavy. Start with low-pressure or faceless formats." },
   },
   ja: {
-    social:      { word:"対人疲労", desc:"長時間の対人交流や感情的な対応を求められる場面で最もエネルギーを消耗します。" },
-    operational: { word:"単調疲労", desc:"反復作業、事務・書類仕事、急な変化への対応で疲れやすいタイプです。" },
-    cognitive:   { word:"過負荷疲労", desc:"曖昧な決断、過剰な情報、完璧主義のプレッシャーで頭が最も早く疲れます。" },
+    social:      { word:"時間制約", desc:"副業に使える時間と体力が限られています。短いルーティン、予約投稿、自動化が必要です。" },
+    operational: { word:"ツールの壁", desc:"ツール設定、決済、デザイン、編集、自動化で止まりやすい傾向があります。簡単なツールとテンプレートから始めましょう。" },
+    cognitive:   { word:"販売プレッシャー", desc:"露出、価格提示、説得、顧客対応に負担を感じやすいです。顔出し不要や低負荷の販売導線から始めると安全です。" },
   },
   zh: {
-    social:      { word:"社交疲劳", desc:"长时间社交互动或需要情感回应的场合最容易消耗你的能量。" },
-    operational: { word:"重复疲劳", desc:"重复性工作、行政文书以及突如其来的变化最容易让你感到疲惫。" },
-    cognitive:   { word:"过载疲劳", desc:"模糊的决策、信息过载和追求完美的压力最容易让你的大脑感到疲惫。" },
+    social:      { word:"时间限制", desc:"可投入副业的时间和精力有限。需要小步骤、定时发布和自动化来降低负担。" },
+    operational: { word:"工具门槛", desc:"可能在工具设置、支付、设计、剪辑或自动化上卡住。建议从简单工具和模板开始。" },
+    cognitive:   { word:"销售压力", desc:"曝光、定价、说服和客户反馈可能带来压力。可以先从低压力或不露脸的形式开始。" },
   },
   es: {
-    social:      { word:"Fatiga Social", desc:"Te agota más la interacción social prolongada o tener que responder emocionalmente." },
-    operational: { word:"Fatiga Rutinaria", desc:"Te agotan el trabajo repetitivo, las tareas administrativas y los cambios repentinos." },
-    cognitive:   { word:"Fatiga por Sobrecarga", desc:"Tu mente se agota más rápido con decisiones ambiguas, exceso de información y la presión de ser perfecto." },
+    social:      { word:"Límite de Tiempo", desc:"Tu tiempo y energía para un negocio paralelo son limitados. Necesitas rutinas pequeñas, programación y automatización." },
+    operational: { word:"Barrera de Herramientas", desc:"Puedes atascarte con herramientas, pagos, diseño, edición o automatización. Empieza con herramientas simples y plantillas." },
+    cognitive:   { word:"Presión de Venta", desc:"La visibilidad, el precio, la persuasión y la atención al cliente pueden pesar. Empieza con formatos de baja presión." },
   },
   ar: {
-    social:      { word:"الإرهاق الاجتماعي", desc:"تستنزفك أكثر التفاعلات الاجتماعية الطويلة أو الاستجابة العاطفية للآخرين." },
-    operational: { word:"إرهاق الروتين", desc:"يستنزفك العمل المتكرر والمهام الإدارية والتغيرات المفاجئة." },
-    cognitive:   { word:"إرهاق الحمل الزائد", desc:"يتعب ذهنك بسرعة أكبر بسبب القرارات الغامضة والمعلومات الزائدة وضغط الكمال." },
+    social:      { word:"قيد الوقت", desc:"وقتك وطاقتك للعمل الجانبي محدودان. تحتاج إلى روتين صغير وجدولة وأتمتة لتقليل العبء." },
+    operational: { word:"حاجز الأدوات", desc:"قد تتعثر في إعداد الأدوات أو الدفع أو التصميم أو التحرير أو الأتمتة. ابدأ بأدوات بسيطة وقوالب جاهزة." },
+    cognitive:   { word:"ضغط البيع", desc:"قد يكون الظهور والتسعير والإقناع وردود العملاء أموراً مرهقة. ابدأ بصيغ منخفضة الضغط أو لا تتطلب الظهور." },
   },
 };
 
@@ -92,319 +92,319 @@ const D_KEYWORDS = {
 const T = {
   ko: {
     name:"한국어", flag:"🇰🇷", dir:"ltr",
-    appTitle:"EPA · 에너지 프로필 검사",
-    appSubtitle:"에너지를 주는 강점과\n소모하는 활동을 함께 파악하세요",
-    sectionStrength:"💪 강점 검사",
-    sectionDrain:"🔋 에너지 소모 검사",
-    sectionDesc1:"어떤 활동이 나에게 에너지를 주는지 확인합니다 (16문항)",
-    sectionDesc2:"어떤 활동이 나의 에너지를 소모시키는지 확인합니다 (12문항)",
+    appTitle:"온라인 부업 적성 검사",
+    appSubtitle:"나에게 맞는 온라인 부업 유형과\n시작할 때 조심해야 할 장벽을 함께 확인하세요",
+    sectionStrength:"💼 부업 적성 검사",
+    sectionDrain:"🚧 시작 장벽 검사",
+    sectionDesc1:"콘텐츠, 운영, 코칭, 분석 중 어떤 부업 방식이 잘 맞는지 확인합니다 (16문항)",
+    sectionDesc2:"시간, 기술, 판매 부담 중 어떤 장벽을 먼저 관리해야 하는지 확인합니다 (12문항)",
     start:"검사 시작하기", next:"다음", prev:"이전",
-    toPartTwo:"약점 검사로 이동 →",
+    toPartTwo:"시작 장벽 검사로 이동 →",
     submit:"결과 분석하기",
-    analyzing:"AI가 통합 분석 중...",
-    resultTitle:"나의 EPA 프로필",
+    analyzing:"AI가 부업 적성을 분석 중...",
+    resultTitle:"나의 온라인 부업 적성",
     retake:"다시 검사하기",
-    strengthSection:"💪 강점 영역",
-    drainSection:"🔋 에너지 소모 영역",
-    aiSection:"🤖 AI 통합 코칭",
+    strengthSection:"💼 부업 적성 영역",
+    drainSection:"🚧 시작 장벽 영역",
+    aiSection:"🤖 AI 부업 코칭",
     yourType:"당신은",
-    drainType:"그리고 에너지를 가장 많이 빼앗기는 순간은",
+    drainType:"먼저 관리해야 할 시작 장벽은",
     questionOf:(c,t)=>`${c} / ${t}`,
     agree5:"매우 그렇다", agree4:"그렇다", agree3:"보통", agree2:"아니다", agree1:"전혀 아니다",
-    sDomains:{ executing:"실행력", influencing:"영향력", relating:"관계력", thinking:"사고력" },
-    dDomains:{ social:"사회적 소모", operational:"운영적 소모", cognitive:"인지적 소모" },
-    partLabel:(p)=> p===1?"1부 · 강점":"2부 · 에너지 소모",
+    sDomains:{ executing:"실행·운영", influencing:"콘텐츠·브랜딩", relating:"코칭·커뮤니티", thinking:"기획·분석" },
+    dDomains:{ social:"시간·체력 제약", operational:"기술·툴 장벽", cognitive:"판매·노출 부담" },
+    partLabel:(p)=> p===1?"1부 · 부업 적성":"2부 · 시작 장벽",
     errorMsg:"분석 중 오류가 발생했습니다. 다시 시도해 주세요.",
     rateLimitMsg:"잠시 요청이 몰렸습니다. 1분 후 다시 시도해 주세요.",
-    aiPrompt:(s,d)=>`당신은 강점 기반 코칭 전문가입니다.
+    aiPrompt:(s,d)=>`당신은 초보자를 돕는 온라인 부업 코치입니다. 과장된 수익 약속 없이, 현실적이고 윤리적인 조언을 제공해야 합니다.
 
-[강점 검사 결과 (1~5점)]
+[온라인 부업 적성 결과 (1~5점)]
 ${s}
 
-[에너지 소모 검사 결과 (1~5점 — 점수가 높을수록 많이 소모됨)]
+[온라인 부업 시작 장벽 결과 (1~5점 — 점수가 높을수록 먼저 관리가 필요함)]
 ${d}
 
 위 결과를 바탕으로 다음을 분석해주세요:
 
-## 💪 핵심 강점 TOP 3
-가장 높은 강점 3개의 의미와 활용법을 설명해주세요.
+## 💼 추천 온라인 부업 유형 TOP 3
+가장 높은 적성 영역을 바탕으로 추천 부업 유형 3개를 제안해주세요. 예시는 블로그/뉴스레터, 숏폼 콘텐츠, 전자책/템플릿 판매, 온라인 클래스, 코칭/상담, 스마트스토어, 제휴 마케팅, 노코드 자동화, AI 활용 서비스 등에서 고르되 결과와 연결해주세요.
 
-## 🔋 주요 에너지 소모 패턴
-점수가 높은 소모 영역을 분석하고, 왜 이것이 힘든지 설명해주세요.
+## 🚧 먼저 조심해야 할 시작 장벽
+점수가 높은 장벽 영역을 분석하고, 초보자가 어디에서 멈추기 쉬운지 설명해주세요.
 
-## ⚡ 강점으로 약점 보완하기
-강점을 활용해 에너지 소모를 줄이는 구체적인 전략을 3가지 제안해주세요.
+## 🗓️ 14일 시작 플랜
+돈을 많이 쓰지 않고 검증할 수 있는 14일 실행 계획을 5단계로 제안해주세요.
 
-## 🌱 지속 가능한 성장 조언
-이 프로필을 가진 사람이 번아웃 없이 성장하는 방법을 조언해주세요.
+## ⚠️ 피해야 할 부업 방식
+이 사람에게 초기에는 맞지 않을 가능성이 높은 부업 방식과 이유를 설명해주세요.
 
 ## 📋 해석상 유의사항
-이 결과는 자기보고식 응답에 기반한 참고 지표이며, 개인을 단일하게 규정하는 진단이 아닙니다. 실제 행동 관찰 및 정기적인 재평가를 통해 함께 검증할 것을 권장한다는 점을 간결하게 한 문단으로 안내해주세요.
+이 검사는 자기보고식 참고 지표이며 수익을 보장하지 않습니다. 실제 적성은 작은 실험, 시장 반응, 꾸준한 실행을 통해 검증해야 한다는 점을 간결하게 안내해주세요.
 
 친근하고 격려하는 톤으로 한국어로 답변해주세요.`,
   },
   en: {
     name:"English", flag:"🇺🇸", dir:"ltr",
-    appTitle:"EPA · Energy Profile Assessment",
-    appSubtitle:"Discover what energizes you\nand what drains your energy",
-    sectionStrength:"💪 Strengths Assessment",
-    sectionDrain:"🔋 Energy Drain Assessment",
-    sectionDesc1:"Identify activities that give you energy (16 questions)",
-    sectionDesc2:"Identify activities that drain your energy (12 questions)",
+    appTitle:"Online Side Hustle Fit Assessment",
+    appSubtitle:"Find your best-fit online side hustle\nand the barriers to manage first",
+    sectionStrength:"💼 Side Hustle Fit",
+    sectionDrain:"🚧 Startup Barrier Check",
+    sectionDesc1:"See whether content, operations, coaching, or analysis fits you best (16 questions)",
+    sectionDesc2:"See whether time, tools, or sales pressure needs attention first (12 questions)",
     start:"Start Assessment", next:"Next", prev:"Back",
-    toPartTwo:"Continue to Drains →",
+    toPartTwo:"Continue to Barriers →",
     submit:"Analyze Results",
-    analyzing:"AI is analyzing...",
-    resultTitle:"My EPA Profile",
+    analyzing:"AI is analyzing your side-hustle fit...",
+    resultTitle:"My Online Side Hustle Fit",
     retake:"Retake Assessment",
-    strengthSection:"💪 Strength Areas",
-    drainSection:"🔋 Energy Drain Areas",
-    aiSection:"🤖 AI Coaching Insights",
+    strengthSection:"💼 Side Hustle Fit Areas",
+    drainSection:"🚧 Startup Barrier Areas",
+    aiSection:"🤖 AI Side Hustle Coaching",
     yourType:"You are",
-    drainType:"And what drains you most is",
+    drainType:"The first barrier to manage is",
     questionOf:(c,t)=>`${c} of ${t}`,
     agree5:"Strongly Agree", agree4:"Agree", agree3:"Neutral", agree2:"Disagree", agree1:"Strongly Disagree",
-    sDomains:{ executing:"Executing", influencing:"Influencing", relating:"Relating", thinking:"Thinking" },
-    dDomains:{ social:"Social Drain", operational:"Operational Drain", cognitive:"Cognitive Drain" },
-    partLabel:(p)=>p===1?"Part 1 · Strengths":"Part 2 · Energy Drains",
+    sDomains:{ executing:"Operations", influencing:"Content & Branding", relating:"Coaching & Community", thinking:"Strategy & Analysis" },
+    dDomains:{ social:"Time & Energy Limits", operational:"Tool & Tech Barrier", cognitive:"Sales & Visibility Pressure" },
+    partLabel:(p)=>p===1?"Part 1 · Side Hustle Fit":"Part 2 · Startup Barriers",
     errorMsg:"An error occurred. Please try again.",
     rateLimitMsg:"Too many requests right now. Please try again in a minute.",
-    aiPrompt:(s,d)=>`You are a strengths-based coaching expert.
+    aiPrompt:(s,d)=>`You are an online side-hustle coach for beginners. Avoid exaggerated income promises and provide realistic, ethical advice.
 
-[Strengths Assessment Results (1–5)]
+[Online Side Hustle Fit Results (1–5)]
 ${s}
 
-[Energy Drain Assessment Results (1–5, higher = more draining)]
+[Startup Barrier Results (1–5, higher = needs more management)]
 ${d}
 
 Based on these results, please analyze:
 
-## 💪 Top 3 Core Strengths
-Explain the meaning and application of the 3 highest-scoring strengths.
+## 💼 Top 3 Recommended Online Side Hustles
+Recommend 3 side-hustle types based on the highest fit areas. Choose from options like blogging/newsletters, short-form content, digital products/templates, online classes, coaching/consulting, e-commerce, affiliate marketing, no-code automation, or AI-assisted services.
 
-## 🔋 Main Energy Drain Patterns
-Analyze the highest drain areas and explain why they feel exhausting.
+## 🚧 First Startup Barriers to Watch
+Analyze the highest barrier areas and explain where beginners with this profile may get stuck.
 
-## ⚡ Using Strengths to Offset Drains
-Suggest 3 specific strategies using strengths to reduce energy drains.
+## 🗓️ 14-Day Starter Plan
+Suggest a low-cost 14-day validation plan in 5 steps.
 
-## 🌱 Sustainable Growth Advice
-Advise how someone with this profile can grow without burning out.
+## ⚠️ Side Hustles to Avoid at First
+Explain which side-hustle types may not fit early on and why.
 
 ## 📋 Interpretive Note
-In one concise paragraph, note that this result is a self-report-based reference indicator, not a definitive diagnosis of the individual, and recommend validating it through real-world observation and periodic reassessment.
+In one concise paragraph, note that this assessment is a self-report reference and does not guarantee income. Recommend validating fit through small experiments, market response, and consistent action.
 
 Respond in a warm, encouraging tone in English using markdown.`,
   },
   ja: {
     name:"日本語", flag:"🇯🇵", dir:"ltr",
-    appTitle:"EPA・エネルギープロファイル診断",
-    appSubtitle:"エネルギーをくれる強みと\n消耗させる活動を把握しましょう",
-    sectionStrength:"💪 強みテスト",
-    sectionDrain:"🔋 エネルギー消耗テスト",
-    sectionDesc1:"あなたにエネルギーを与える活動を確認します（16問）",
-    sectionDesc2:"あなたのエネルギーを消耗させる活動を確認します（12問）",
+    appTitle:"オンライン副業適性診断",
+    appSubtitle:"自分に合うオンライン副業タイプと\n最初に管理すべき壁を確認しましょう",
+    sectionStrength:"💼 副業適性チェック",
+    sectionDrain:"🚧 開始時の壁チェック",
+    sectionDesc1:"コンテンツ、運営、コーチング、分析のどれが合うか確認します（16問）",
+    sectionDesc2:"時間、ツール、販売プレッシャーのどれを先に管理すべきか確認します（12問）",
     start:"テストを始める", next:"次へ", prev:"戻る",
-    toPartTwo:"消耗テストへ →",
+    toPartTwo:"開始時の壁チェックへ →",
     submit:"結果を分析する",
-    analyzing:"AIが分析中...",
-    resultTitle:"私のEPAプロファイル",
+    analyzing:"AIが副業適性を分析中...",
+    resultTitle:"私のオンライン副業適性",
     retake:"もう一度受ける",
-    strengthSection:"💪 強み領域",
-    drainSection:"🔋 エネルギー消耗領域",
-    aiSection:"🤖 AI総合コーチング",
+    strengthSection:"💼 副業適性領域",
+    drainSection:"🚧 開始時の壁領域",
+    aiSection:"🤖 AI副業コーチング",
     yourType:"あなたは",
-    drainType:"そして最もエネルギーを消耗するのは",
+    drainType:"最初に管理すべき壁は",
     questionOf:(c,t)=>`${c} / ${t}`,
     agree5:"強くそう思う", agree4:"そう思う", agree3:"どちらでもない", agree2:"そう思わない", agree1:"全くそう思わない",
-    sDomains:{ executing:"実行力", influencing:"影響力", relating:"関係力", thinking:"思考力" },
-    dDomains:{ social:"社会的消耗", operational:"運営的消耗", cognitive:"認知的消耗" },
-    partLabel:(p)=>p===1?"第1部 · 強み":"第2部 · 消耗",
+    sDomains:{ executing:"実行・運営", influencing:"コンテンツ・ブランド", relating:"コーチング・コミュニティ", thinking:"企画・分析" },
+    dDomains:{ social:"時間・体力制約", operational:"ツール・技術の壁", cognitive:"販売・露出プレッシャー" },
+    partLabel:(p)=>p===1?"第1部 · 副業適性":"第2部 · 開始時の壁",
     errorMsg:"エラーが発生しました。もう一度お試しください。",
     rateLimitMsg:"リクエストが集中しています。1分後にもう一度お試しください。",
-    aiPrompt:(s,d)=>`あなたは強みベースのコーチング専門家です。
+    aiPrompt:(s,d)=>`あなたは初心者向けのオンライン副業コーチです。誇張された収益保証は避け、現実的で倫理的な助言をしてください。
 
-[強みテスト結果（1〜5点）]
+[オンライン副業適性結果（1〜5点）]
 ${s}
 
-[エネルギー消耗テスト結果（1〜5点、高いほど消耗が大きい）]
+[開始時の壁の結果（1〜5点、高いほど先に管理が必要）]
 ${d}
 
 以下を分析してください：
 
-## 💪 核心的な強みTOP3
-最も高い3つの強みの意味と活用法を説明してください。
+## 💼 おすすめオンライン副業TOP3
+最も高い適性領域に基づいて、副業タイプを3つ提案してください。ブログ/ニュースレター、ショート動画、デジタル商品/テンプレート、オンライン講座、コーチング/相談、EC、アフィリエイト、ノーコード自動化、AI活用サービスなどから結果に合うものを選んでください。
 
-## 🔋 主なエネルギー消耗パターン
-消耗スコアが高い領域を分析し、なぜそれが辛いのかを説明してください。
+## 🚧 先に注意すべき開始時の壁
+点数が高い壁を分析し、初心者がどこで止まりやすいか説明してください。
 
-## ⚡ 強みで消耗を補う方法
-強みを使ってエネルギー消耗を減らす具体的な戦略を3つ提案してください。
+## 🗓️ 14日間のスタートプラン
+お金をかけすぎず検証できる14日間の実行計画を5ステップで提案してください。
 
-## 🌱 持続可能な成長のアドバイス
-このプロフィールを持つ人がバーンアウトせずに成長する方法をアドバイスしてください。
+## ⚠️ 最初は避けたい副業
+初期段階では合わない可能性がある副業タイプと理由を説明してください。
 
 ## 📋 解釈上の留意点
-この結果は自己報告に基づく参考指標であり、個人を一義的に規定する診断ではないことを、簡潔な一段落で伝えてください。実際の行動観察と定期的な再評価を通じて検証することを推奨してください。
+この診断は自己申告に基づく参考指標であり、収益を保証するものではありません。小さな実験、市場の反応、継続的な実行を通じて適性を検証すべきだと簡潔に伝えてください。
 
 親しみやすく励ます口調で日本語で回答してください。`,
   },
   zh: {
     name:"中文", flag:"🇨🇳", dir:"ltr",
-    appTitle:"EPA · 能量画像测评",
-    appSubtitle:"了解给你能量的优势\n和消耗你能量的活动",
-    sectionStrength:"💪 优势测评",
-    sectionDrain:"🔋 能量消耗测评",
-    sectionDesc1:"确认哪些活动给你带来能量（16题）",
-    sectionDesc2:"确认哪些活动消耗你的能量（12题）",
+    appTitle:"在线副业适性测评",
+    appSubtitle:"找到适合你的在线副业类型\n以及最需要先管理的启动障碍",
+    sectionStrength:"💼 副业适性测评",
+    sectionDrain:"🚧 启动障碍测评",
+    sectionDesc1:"确认内容、运营、教练或分析中哪种副业方式更适合你（16题）",
+    sectionDesc2:"确认时间、工具或销售压力中哪个障碍需要优先管理（12题）",
     start:"开始测评", next:"下一题", prev:"上一题",
-    toPartTwo:"进入消耗测评 →",
+    toPartTwo:"进入启动障碍测评 →",
     submit:"分析结果",
-    analyzing:"AI分析中...",
-    resultTitle:"我的EPA画像",
+    analyzing:"AI正在分析你的副业适性...",
+    resultTitle:"我的在线副业适性",
     retake:"重新测评",
-    strengthSection:"💪 优势领域",
-    drainSection:"🔋 能量消耗领域",
-    aiSection:"🤖 AI综合辅导",
+    strengthSection:"💼 副业适性领域",
+    drainSection:"🚧 启动障碍领域",
+    aiSection:"🤖 AI副业辅导",
     yourType:"你是",
-    drainType:"而最消耗你能量的是",
+    drainType:"最需要先管理的障碍是",
     questionOf:(c,t)=>`${c} / ${t}`,
     agree5:"非常同意", agree4:"同意", agree3:"一般", agree2:"不同意", agree1:"非常不同意",
-    sDomains:{ executing:"执行力", influencing:"影响力", relating:"关系力", thinking:"思考力" },
-    dDomains:{ social:"社交消耗", operational:"运营消耗", cognitive:"认知消耗" },
-    partLabel:(p)=>p===1?"第1部分 · 优势":"第2部分 · 消耗",
+    sDomains:{ executing:"执行·运营", influencing:"内容·品牌", relating:"教练·社群", thinking:"策划·分析" },
+    dDomains:{ social:"时间·精力限制", operational:"工具·技术门槛", cognitive:"销售·曝光压力" },
+    partLabel:(p)=>p===1?"第1部分 · 副业适性":"第2部分 · 启动障碍",
     errorMsg:"分析过程中出现错误，请重试。",
     rateLimitMsg:"请求过多，请1分钟后重试。",
-    aiPrompt:(s,d)=>`你是一位基于优势的专业教练。
+    aiPrompt:(s,d)=>`你是一位面向新手的在线副业教练。请避免夸大的收入承诺，提供现实且合乎伦理的建议。
 
-[优势测评结果（1-5分）]
+[在线副业适性结果（1-5分）]
 ${s}
 
-[能量消耗测评结果（1-5分，分数越高消耗越大）]
+[启动障碍结果（1-5分，分数越高越需要优先管理）]
 ${d}
 
 请分析以下内容：
 
-## 💪 核心优势TOP3
-解释得分最高的3个优势的含义和应用方法。
+## 💼 推荐在线副业TOP3
+根据得分最高的适性领域，推荐3种副业类型。可从博客/通讯、短视频、电子书/模板、线上课程、教练/咨询、网店、联盟营销、无代码自动化、AI辅助服务等选项中选择，并与结果连接。
 
-## 🔋 主要能量消耗模式
-分析消耗得分高的领域，解释为什么这些活动令人疲惫。
+## 🚧 需要先注意的启动障碍
+分析得分较高的障碍领域，说明新手容易在哪些地方停下来。
 
-## ⚡ 用优势弥补弱点
-提出3个利用优势减少能量消耗的具体策略。
+## 🗓️ 14天启动计划
+提出一个低成本验证的14天执行计划，分为5个步骤。
 
-## 🌱 可持续成长建议
-建议拥有此档案的人如何在不倦怠的情况下持续成长。
+## ⚠️ 初期应避免的副业
+说明哪些副业类型在初期可能不太适合，以及原因。
 
 ## 📋 解读说明
-请用简洁的一段话说明，该结果是基于自我报告的参考指标，并非对个人的最终诊断，建议通过实际行为观察和定期复测加以验证。
+请用简洁的一段话说明，该测评是基于自我报告的参考指标，并不保证收入。建议通过小实验、市场反馈和持续执行来验证真实适性。
 
 请用友好、鼓励的语气用中文回答，使用Markdown格式。`,
   },
   es: {
     name:"Español", flag:"🇪🇸", dir:"ltr",
-    appTitle:"EPA · Evaluación de Perfil Energético",
-    appSubtitle:"Descubre qué te da energía\ny qué te la consume",
-    sectionStrength:"💪 Evaluación de Fortalezas",
-    sectionDrain:"🔋 Evaluación de Desgaste",
-    sectionDesc1:"Identifica actividades que te dan energía (16 preguntas)",
-    sectionDesc2:"Identifica actividades que consumen tu energía (12 preguntas)",
+    appTitle:"Evaluación de Aptitud para Negocios Online",
+    appSubtitle:"Encuentra el negocio online que mejor encaja contigo\ny las barreras que debes gestionar primero",
+    sectionStrength:"💼 Aptitud para Negocio Online",
+    sectionDrain:"🚧 Barreras de Inicio",
+    sectionDesc1:"Identifica si encajas mejor con contenido, operaciones, coaching o análisis (16 preguntas)",
+    sectionDesc2:"Identifica si debes gestionar primero tiempo, herramientas o presión de venta (12 preguntas)",
     start:"Iniciar Evaluación", next:"Siguiente", prev:"Anterior",
-    toPartTwo:"Continuar al Desgaste →",
+    toPartTwo:"Continuar a Barreras →",
     submit:"Analizar Resultados",
-    analyzing:"La IA está analizando...",
-    resultTitle:"Mi Perfil EPA",
+    analyzing:"La IA está analizando tu aptitud...",
+    resultTitle:"Mi Aptitud para Negocios Online",
     retake:"Repetir Evaluación",
-    strengthSection:"💪 Áreas de Fortaleza",
-    drainSection:"🔋 Áreas de Desgaste",
-    aiSection:"🤖 Coaching con IA",
+    strengthSection:"💼 Áreas de Aptitud",
+    drainSection:"🚧 Áreas de Barrera",
+    aiSection:"🤖 Coaching de Negocio Online con IA",
     yourType:"Eres",
-    drainType:"Y lo que más te agota es",
+    drainType:"La primera barrera a gestionar es",
     questionOf:(c,t)=>`${c} de ${t}`,
     agree5:"Muy de acuerdo", agree4:"De acuerdo", agree3:"Neutral", agree2:"En desacuerdo", agree1:"Muy en desacuerdo",
-    sDomains:{ executing:"Ejecución", influencing:"Influencia", relating:"Relación", thinking:"Pensamiento" },
-    dDomains:{ social:"Desgaste Social", operational:"Desgaste Operacional", cognitive:"Desgaste Cognitivo" },
-    partLabel:(p)=>p===1?"Parte 1 · Fortalezas":"Parte 2 · Desgaste",
+    sDomains:{ executing:"Operaciones", influencing:"Contenido y Marca", relating:"Coaching y Comunidad", thinking:"Estrategia y Análisis" },
+    dDomains:{ social:"Límites de Tiempo y Energía", operational:"Barrera de Herramientas", cognitive:"Presión de Venta y Visibilidad" },
+    partLabel:(p)=>p===1?"Parte 1 · Aptitud":"Parte 2 · Barreras",
     errorMsg:"Ocurrió un error. Por favor intenta de nuevo.",
     rateLimitMsg:"Demasiadas solicitudes en este momento. Intenta de nuevo en un minuto.",
-    aiPrompt:(s,d)=>`Eres un experto en coaching basado en fortalezas.
+    aiPrompt:(s,d)=>`Eres un coach de negocios online para principiantes. Evita promesas exageradas de ingresos y ofrece consejos realistas y éticos.
 
-[Resultados de Fortalezas (1–5)]
+[Resultados de Aptitud para Negocio Online (1–5)]
 ${s}
 
-[Resultados de Desgaste Energético (1–5, mayor = más agotador)]
+[Resultados de Barreras de Inicio (1–5, mayor = requiere más gestión)]
 ${d}
 
 Analiza lo siguiente:
 
-## 💪 Top 3 Fortalezas Principales
-Explica el significado y aplicación de las 3 fortalezas más altas.
+## 💼 Top 3 Negocios Online Recomendados
+Recomienda 3 tipos de negocio online según las áreas de mayor aptitud. Puedes elegir entre blog/newsletter, videos cortos, productos digitales/plantillas, clases online, coaching/consultoría, tienda online, marketing de afiliados, automatización no-code o servicios con IA.
 
-## 🔋 Patrones de Desgaste Principales
-Analiza las áreas de mayor desgaste y por qué se sienten agotadoras.
+## 🚧 Barreras de Inicio a Vigilar
+Analiza las barreras con mayor puntuación y explica dónde podría atascarse un principiante con este perfil.
 
-## ⚡ Usar Fortalezas para Compensar el Desgaste
-Sugiere 3 estrategias específicas usando fortalezas para reducir el desgaste.
+## 🗓️ Plan de Inicio de 14 Días
+Sugiere un plan de validación de bajo costo en 5 pasos.
 
-## 🌱 Consejo de Crecimiento Sostenible
-Aconseja cómo alguien con este perfil puede crecer sin agotarse.
+## ⚠️ Negocios a Evitar al Principio
+Explica qué tipos de negocio podrían no encajar al inicio y por qué.
 
 ## 📋 Nota Interpretativa
-En un párrafo conciso, indica que este resultado es un indicador de referencia basado en autoinforme, no un diagnóstico definitivo de la persona, y recomienda validarlo mediante la observación real y reevaluaciones periódicas.
+En un párrafo conciso, indica que esta evaluación es una referencia basada en autoinforme y no garantiza ingresos. Recomienda validar la aptitud con pequeños experimentos, respuesta del mercado y acción constante.
 
 Responde en español con tono cálido y alentador en formato markdown.`,
   },
   ar: {
     name:"العربية", flag:"🇸🇦", dir:"rtl",
-    appTitle:"EPA · تقييم الملف الطاقي",
-    appSubtitle:"اكتشف ما يمنحك الطاقة\nوما يستنزفها",
-    sectionStrength:"💪 تقييم نقاط القوة",
-    sectionDrain:"🔋 تقييم استنزاف الطاقة",
-    sectionDesc1:"تحديد الأنشطة التي تمنحك الطاقة (16 سؤالاً)",
-    sectionDesc2:"تحديد الأنشطة التي تستنزف طاقتك (12 سؤالاً)",
+    appTitle:"تقييم ملاءمة العمل الجانبي عبر الإنترنت",
+    appSubtitle:"اكتشف نوع العمل الجانبي الأنسب لك\nوالعوائق التي يجب إدارتها أولاً",
+    sectionStrength:"💼 ملاءمة العمل الجانبي",
+    sectionDrain:"🚧 فحص عوائق البداية",
+    sectionDesc1:"اكتشف هل يناسبك المحتوى أو التشغيل أو التدريب أو التحليل أكثر (16 سؤالاً)",
+    sectionDesc2:"اكتشف هل تحتاج أولاً إلى إدارة الوقت أو الأدوات أو ضغط البيع (12 سؤالاً)",
     start:"بدء التقييم", next:"التالي", prev:"السابق",
-    toPartTwo:"الانتقال إلى تقييم الاستنزاف ←",
+    toPartTwo:"الانتقال إلى عوائق البداية ←",
     submit:"تحليل النتائج",
-    analyzing:"الذكاء الاصطناعي يحلل...",
-    resultTitle:"ملف EPA الخاص بي",
+    analyzing:"الذكاء الاصطناعي يحلل ملاءمتك للعمل الجانبي...",
+    resultTitle:"ملاءمتي للعمل الجانبي عبر الإنترنت",
     retake:"إعادة التقييم",
-    strengthSection:"💪 مجالات القوة",
-    drainSection:"🔋 مجالات استنزاف الطاقة",
-    aiSection:"🤖 تدريب ذكاء اصطناعي",
+    strengthSection:"💼 مجالات الملاءمة",
+    drainSection:"🚧 مجالات العوائق",
+    aiSection:"🤖 تدريب العمل الجانبي بالذكاء الاصطناعي",
     yourType:"أنت",
-    drainType:"وما يستنزف طاقتك أكثر هو",
+    drainType:"أول عائق يجب إدارته هو",
     questionOf:(c,t)=>`${c} من ${t}`,
     agree5:"أوافق بشدة", agree4:"أوافق", agree3:"محايد", agree2:"لا أوافق", agree1:"لا أوافق بشدة",
-    sDomains:{ executing:"التنفيذ", influencing:"التأثير", relating:"العلاقات", thinking:"التفكير" },
-    dDomains:{ social:"الاستنزاف الاجتماعي", operational:"الاستنزاف التشغيلي", cognitive:"الاستنزاف المعرفي" },
-    partLabel:(p)=>p===1?"الجزء 1 · نقاط القوة":"الجزء 2 · الاستنزاف",
+    sDomains:{ executing:"التشغيل والتنفيذ", influencing:"المحتوى والعلامة", relating:"التدريب والمجتمع", thinking:"الاستراتيجية والتحليل" },
+    dDomains:{ social:"قيود الوقت والطاقة", operational:"حاجز الأدوات والتقنية", cognitive:"ضغط البيع والظهور" },
+    partLabel:(p)=>p===1?"الجزء 1 · الملاءمة":"الجزء 2 · عوائق البداية",
     errorMsg:"حدث خطأ أثناء التحليل. يرجى المحاولة مرة أخرى.",
     rateLimitMsg:"عدد كبير جداً من الطلبات حالياً. يرجى المحاولة مرة أخرى بعد دقيقة.",
-    aiPrompt:(s,d)=>`أنت خبير في التدريب القائم على نقاط القوة.
+    aiPrompt:(s,d)=>`أنت مدرب أعمال جانبية عبر الإنترنت للمبتدئين. تجنب الوعود المبالغ فيها بالدخل، وقدم نصائح واقعية وأخلاقية.
 
-[نتائج تقييم نقاط القوة (1-5)]
+[نتائج ملاءمة العمل الجانبي عبر الإنترنت (1-5)]
 ${s}
 
-[نتائج تقييم استنزاف الطاقة (1-5، كلما زاد الرقم زاد الاستنزاف)]
+[نتائج عوائق البداية (1-5، كلما زاد الرقم احتاج إلى إدارة أكبر)]
 ${d}
 
 يرجى تحليل ما يلي:
 
-## 💪 أهم 3 نقاط قوة
-اشرح معنى وتطبيق أعلى 3 نقاط قوة.
+## 💼 أفضل 3 أعمال جانبية مقترحة عبر الإنترنت
+اقترح 3 أنواع أعمال جانبية بناءً على أعلى مجالات الملاءمة. اختر من مثل المدونات/النشرات، الفيديوهات القصيرة، المنتجات الرقمية/القوالب، الدورات، التدريب/الاستشارات، التجارة الإلكترونية، التسويق بالعمولة، الأتمتة بدون كود، أو خدمات الذكاء الاصطناعي.
 
-## 🔋 أنماط استنزاف الطاقة الرئيسية
-حلل مجالات الاستنزاف الأعلى واشرح سبب إرهاقها.
+## 🚧 عوائق البداية التي يجب الانتباه لها
+حلل العوائق الأعلى واشرح أين قد يتوقف المبتدئ صاحب هذا الملف.
 
-## ⚡ استخدام نقاط القوة لتعويض نقاط الضعف
-اقترح 3 استراتيجيات محددة لتقليل استنزاف الطاقة باستخدام نقاط القوة.
+## 🗓️ خطة بداية لمدة 14 يوماً
+اقترح خطة تحقق منخفضة التكلفة من 5 خطوات.
 
-## 🌱 نصيحة للنمو المستدام
-انصح الشخص ذا هذا الملف بكيفية النمو دون الإرهاق.
+## ⚠️ أعمال يفضل تجنبها في البداية
+اشرح أنواع الأعمال التي قد لا تناسب هذا الشخص في البداية ولماذا.
 
 ## 📋 ملاحظة تفسيرية
-في فقرة موجزة، وضّح أن هذه النتيجة مؤشر مرجعي قائم على التقرير الذاتي وليست تشخيصاً نهائياً للفرد، وأوصِ بالتحقق منها من خلال الملاحظة الواقعية وإعادة التقييم الدوري.
+في فقرة موجزة، وضّح أن هذا التقييم مرجع قائم على التقرير الذاتي ولا يضمن الدخل. أوصِ بالتحقق من الملاءمة من خلال تجارب صغيرة واستجابة السوق والاستمرار في التنفيذ.
 
 أجب باللغة العربية بأسلوب دافئ ومشجع بتنسيق Markdown.`,
   },
@@ -413,22 +413,22 @@ ${d}
 // ─── 강점 문항 ───────────────────────────────────────────────────────────────
 const STRENGTH_Q = {
   ko:[
-    {id:"s1",domain:"executing",text:"나는 목표를 세우면 끝까지 완수하는 편이다."},
-    {id:"s2",domain:"executing",text:"나는 복잡한 일도 체계적으로 정리하는 것을 즐긴다."},
-    {id:"s3",domain:"executing",text:"나는 마감 기한을 철저히 지키는 편이다."},
-    {id:"s4",domain:"executing",text:"나는 세부 사항까지 꼼꼼히 확인한다."},
-    {id:"s5",domain:"influencing",text:"나는 사람들에게 새로운 아이디어를 설득하는 것이 즐겁다."},
-    {id:"s6",domain:"influencing",text:"나는 모임에서 자연스럽게 주도적 역할을 맡는다."},
-    {id:"s7",domain:"influencing",text:"나는 타인이 더 나은 결정을 내리도록 돕는 것을 좋아한다."},
-    {id:"s8",domain:"influencing",text:"나는 도전적인 목표를 향해 사람들을 동기부여할 수 있다."},
-    {id:"s9",domain:"relating",text:"나는 처음 만난 사람과도 쉽게 친해진다."},
-    {id:"s10",domain:"relating",text:"나는 다른 사람의 감정을 잘 파악하는 편이다."},
-    {id:"s11",domain:"relating",text:"나는 팀 안에서 갈등을 중재하는 역할을 자주 맡는다."},
-    {id:"s12",domain:"relating",text:"나는 주변 사람들의 성장을 도울 때 보람을 느낀다."},
-    {id:"s13",domain:"thinking",text:"나는 결정 전에 다양한 가능성을 오래 고민한다."},
-    {id:"s14",domain:"thinking",text:"나는 복잡한 문제를 분석하는 것이 흥미롭다."},
-    {id:"s15",domain:"thinking",text:"나는 장기적인 관점에서 미래를 계획하는 것을 좋아한다."},
-    {id:"s16",domain:"thinking",text:"나는 새로운 개념이나 아이디어를 빠르게 습득한다."},
+    {id:"s1",domain:"executing",text:"정해진 시간에 꾸준히 업로드하거나 상품을 관리하는 루틴을 만들 자신이 있다."},
+    {id:"s2",domain:"executing",text:"판매 페이지, 주문, 고객 문의, 정산처럼 운영 흐름을 정리하는 일이 크게 부담스럽지 않다."},
+    {id:"s3",domain:"executing",text:"완벽하지 않아도 먼저 출시하고 반응을 보며 개선하는 방식이 나와 맞다."},
+    {id:"s4",domain:"executing",text:"반복되는 업무를 체크리스트나 템플릿으로 만들어 효율화하는 것을 좋아한다."},
+    {id:"s5",domain:"influencing",text:"내 경험이나 생각을 글, 영상, 이미지 콘텐츠로 표현하는 일이 비교적 즐겁다."},
+    {id:"s6",domain:"influencing",text:"사람들이 관심 가질 제목, 썸네일, Hook을 고민하는 과정에 흥미가 있다."},
+    {id:"s7",domain:"influencing",text:"좋은 제품이나 정보를 발견하면 다른 사람에게 추천하고 싶어진다."},
+    {id:"s8",domain:"influencing",text:"조회수나 반응 데이터를 보며 콘텐츠 방향을 바꾸는 실험을 해볼 수 있다."},
+    {id:"s9",domain:"relating",text:"누군가의 고민을 듣고 상황에 맞는 조언이나 피드백을 주는 일이 잘 맞는다."},
+    {id:"s10",domain:"relating",text:"온라인 커뮤니티나 소모임에서 사람들의 참여를 이끌어내는 데 관심이 있다."},
+    {id:"s11",domain:"relating",text:"내가 배운 것을 초보자 눈높이에 맞춰 설명하는 편이다."},
+    {id:"s12",domain:"relating",text:"사람이 실제로 변화하거나 성장하는 과정을 볼 때 큰 보람을 느낀다."},
+    {id:"s13",domain:"thinking",text:"시장, 키워드, 경쟁 상품을 조사해 기회를 찾는 과정이 흥미롭다."},
+    {id:"s14",domain:"thinking",text:"여러 정보를 모아 전자책, 강의안, 체크리스트처럼 구조화하는 일을 좋아한다."},
+    {id:"s15",domain:"thinking",text:"AI 도구, 노코드, 자동화 도구를 배워 업무를 줄이는 데 관심이 많다."},
+    {id:"s16",domain:"thinking",text:"감으로 움직이기보다 작은 실험과 데이터를 보고 다음 행동을 정하는 편이다."},
   ],
   en:[
     {id:"s1",domain:"executing",text:"Once I set a goal, I always see it through to completion."},
@@ -522,21 +522,116 @@ const STRENGTH_Q = {
   ],
 };
 
+STRENGTH_Q.en = [
+  {id:"s1",domain:"executing",text:"I can build a routine for consistently publishing content or managing products."},
+  {id:"s2",domain:"executing",text:"Handling sales pages, orders, customer questions, and payments does not feel too overwhelming."},
+  {id:"s3",domain:"executing",text:"I can launch before things are perfect and improve based on feedback."},
+  {id:"s4",domain:"executing",text:"I like turning repeated tasks into checklists or templates."},
+  {id:"s5",domain:"influencing",text:"I enjoy expressing my experience or ideas through writing, video, or images."},
+  {id:"s6",domain:"influencing",text:"I am interested in creating titles, thumbnails, or hooks that attract attention."},
+  {id:"s7",domain:"influencing",text:"When I find a useful product or idea, I naturally want to recommend it."},
+  {id:"s8",domain:"influencing",text:"I can experiment with content direction based on views, clicks, or reactions."},
+  {id:"s9",domain:"relating",text:"I enjoy listening to someone's problem and giving advice or feedback that fits their situation."},
+  {id:"s10",domain:"relating",text:"I am interested in encouraging participation in an online community or small group."},
+  {id:"s11",domain:"relating",text:"I often explain what I learned in a beginner-friendly way."},
+  {id:"s12",domain:"relating",text:"I feel rewarded when I see people actually change or grow."},
+  {id:"s13",domain:"thinking",text:"I enjoy researching markets, keywords, and competing products to find opportunities."},
+  {id:"s14",domain:"thinking",text:"I like turning information into ebooks, lesson outlines, checklists, or frameworks."},
+  {id:"s15",domain:"thinking",text:"I am interested in learning AI, no-code, or automation tools to reduce work."},
+  {id:"s16",domain:"thinking",text:"I prefer making next moves from small experiments and data rather than only instinct."},
+];
+
+STRENGTH_Q.ja = [
+  {id:"s1",domain:"executing",text:"決まった時間に継続して投稿したり商品を管理したりするルーティンを作る自信がある。"},
+  {id:"s2",domain:"executing",text:"販売ページ、注文、顧客対応、決済などの運営フローを整理することに大きな抵抗はない。"},
+  {id:"s3",domain:"executing",text:"完璧でなくても先に公開し、反応を見ながら改善するやり方が合っている。"},
+  {id:"s4",domain:"executing",text:"繰り返し作業をチェックリストやテンプレートにして効率化するのが好きだ。"},
+  {id:"s5",domain:"influencing",text:"自分の経験や考えを文章、動画、画像で表現することが比較的楽しい。"},
+  {id:"s6",domain:"influencing",text:"人が関心を持つタイトル、サムネイル、導入文を考えることに興味がある。"},
+  {id:"s7",domain:"influencing",text:"良い商品や情報を見つけると、他の人に勧めたくなる。"},
+  {id:"s8",domain:"influencing",text:"閲覧数や反応データを見ながらコンテンツの方向を変える実験ができる。"},
+  {id:"s9",domain:"relating",text:"誰かの悩みを聞き、状況に合った助言やフィードバックをすることが合っている。"},
+  {id:"s10",domain:"relating",text:"オンラインコミュニティや小さなグループで参加を促すことに関心がある。"},
+  {id:"s11",domain:"relating",text:"自分が学んだことを初心者目線で説明することが多い。"},
+  {id:"s12",domain:"relating",text:"人が実際に変化したり成長したりする過程を見ると大きなやりがいを感じる。"},
+  {id:"s13",domain:"thinking",text:"市場、キーワード、競合商品を調べて機会を探す過程が面白い。"},
+  {id:"s14",domain:"thinking",text:"情報を集めて電子書籍、講座案、チェックリストのように構造化するのが好きだ。"},
+  {id:"s15",domain:"thinking",text:"AIツール、ノーコード、自動化ツールを学んで作業を減らすことに関心がある。"},
+  {id:"s16",domain:"thinking",text:"感覚だけで動くより、小さな実験とデータを見て次の行動を決める方だ。"},
+];
+
+STRENGTH_Q.zh = [
+  {id:"s1",domain:"executing",text:"我有信心建立固定节奏，持续发布内容或管理产品。"},
+  {id:"s2",domain:"executing",text:"整理销售页面、订单、客户咨询和收款流程对我来说不算太大负担。"},
+  {id:"s3",domain:"executing",text:"即使不完美，我也可以先发布，再根据反馈改进。"},
+  {id:"s4",domain:"executing",text:"我喜欢把重复工作做成清单或模板来提高效率。"},
+  {id:"s5",domain:"influencing",text:"我比较喜欢用文字、视频或图片表达自己的经验和想法。"},
+  {id:"s6",domain:"influencing",text:"我对设计吸引人的标题、封面或开头很感兴趣。"},
+  {id:"s7",domain:"influencing",text:"发现好的产品或信息时，我自然想推荐给别人。"},
+  {id:"s8",domain:"influencing",text:"我可以根据浏览量、点击或反馈来调整内容方向。"},
+  {id:"s9",domain:"relating",text:"我适合倾听别人的问题，并给出符合情况的建议或反馈。"},
+  {id:"s10",domain:"relating",text:"我对带动线上社群或小组参与感兴趣。"},
+  {id:"s11",domain:"relating",text:"我常常能用适合新手的方式解释自己学到的东西。"},
+  {id:"s12",domain:"relating",text:"看到别人真正改变或成长时，我会很有成就感。"},
+  {id:"s13",domain:"thinking",text:"我喜欢研究市场、关键词和竞品来寻找机会。"},
+  {id:"s14",domain:"thinking",text:"我喜欢把信息整理成电子书、课程大纲、清单或框架。"},
+  {id:"s15",domain:"thinking",text:"我对学习AI工具、无代码工具或自动化来减少工作量很感兴趣。"},
+  {id:"s16",domain:"thinking",text:"相比凭感觉行动，我更喜欢通过小实验和数据决定下一步。"},
+];
+
+STRENGTH_Q.es = [
+  {id:"s1",domain:"executing",text:"Puedo crear una rutina para publicar contenido o gestionar productos de forma constante."},
+  {id:"s2",domain:"executing",text:"Organizar páginas de venta, pedidos, preguntas de clientes y pagos no me abruma demasiado."},
+  {id:"s3",domain:"executing",text:"Puedo lanzar algo antes de que sea perfecto y mejorarlo con la respuesta del mercado."},
+  {id:"s4",domain:"executing",text:"Me gusta convertir tareas repetidas en listas de control o plantillas."},
+  {id:"s5",domain:"influencing",text:"Disfruto expresar mi experiencia o ideas mediante texto, video o imágenes."},
+  {id:"s6",domain:"influencing",text:"Me interesa pensar en títulos, miniaturas o ganchos que atraigan atención."},
+  {id:"s7",domain:"influencing",text:"Cuando encuentro un producto o información útil, naturalmente quiero recomendarlo."},
+  {id:"s8",domain:"influencing",text:"Puedo experimentar con la dirección del contenido según vistas, clics o reacciones."},
+  {id:"s9",domain:"relating",text:"Me gusta escuchar problemas de otros y dar consejos o feedback según su situación."},
+  {id:"s10",domain:"relating",text:"Me interesa fomentar la participación en una comunidad online o grupo pequeño."},
+  {id:"s11",domain:"relating",text:"Suelo explicar lo que aprendo de una forma fácil para principiantes."},
+  {id:"s12",domain:"relating",text:"Me motiva ver que las personas realmente cambian o crecen."},
+  {id:"s13",domain:"thinking",text:"Disfruto investigar mercados, palabras clave y competidores para encontrar oportunidades."},
+  {id:"s14",domain:"thinking",text:"Me gusta convertir información en ebooks, planes de clase, listas o marcos de trabajo."},
+  {id:"s15",domain:"thinking",text:"Me interesa aprender herramientas de IA, no-code o automatización para reducir trabajo."},
+  {id:"s16",domain:"thinking",text:"Prefiero decidir el siguiente paso con pequeños experimentos y datos, no solo intuición."},
+];
+
+STRENGTH_Q.ar = [
+  {id:"s1",domain:"executing",text:"أستطيع بناء روتين للنشر المستمر أو إدارة المنتجات بانتظام."},
+  {id:"s2",domain:"executing",text:"تنظيم صفحات البيع والطلبات وأسئلة العملاء والمدفوعات لا يبدو مرهقاً جداً لي."},
+  {id:"s3",domain:"executing",text:"أستطيع الإطلاق قبل الكمال ثم التحسين بناءً على ردود الفعل."},
+  {id:"s4",domain:"executing",text:"أحب تحويل المهام المتكررة إلى قوائم تحقق أو قوالب."},
+  {id:"s5",domain:"influencing",text:"أستمتع بالتعبير عن خبرتي أو أفكاري عبر الكتابة أو الفيديو أو الصور."},
+  {id:"s6",domain:"influencing",text:"يهتمني التفكير في عناوين أو صور مصغرة أو بدايات تجذب الانتباه."},
+  {id:"s7",domain:"influencing",text:"عندما أجد منتجاً أو معلومة مفيدة، أرغب طبيعياً في توصيتها للآخرين."},
+  {id:"s8",domain:"influencing",text:"أستطيع تجربة اتجاهات مختلفة للمحتوى بناءً على المشاهدات أو النقرات أو التفاعل."},
+  {id:"s9",domain:"relating",text:"أحب الاستماع إلى مشكلة شخص ما وتقديم نصيحة أو ملاحظات تناسب موقفه."},
+  {id:"s10",domain:"relating",text:"أهتم بتشجيع المشاركة في مجتمع إلكتروني أو مجموعة صغيرة."},
+  {id:"s11",domain:"relating",text:"غالباً أشرح ما تعلمته بطريقة مناسبة للمبتدئين."},
+  {id:"s12",domain:"relating",text:"أشعر بالرضا عندما أرى الناس يتغيرون أو ينمون فعلاً."},
+  {id:"s13",domain:"thinking",text:"أستمتع بالبحث في الأسواق والكلمات المفتاحية والمنتجات المنافسة لاكتشاف الفرص."},
+  {id:"s14",domain:"thinking",text:"أحب تحويل المعلومات إلى كتب رقمية أو خطط دروس أو قوائم أو أطر عمل."},
+  {id:"s15",domain:"thinking",text:"أهتم بتعلم أدوات الذكاء الاصطناعي أو الأدوات بدون كود أو الأتمتة لتقليل العمل."},
+  {id:"s16",domain:"thinking",text:"أفضل اتخاذ الخطوة التالية بناءً على تجارب صغيرة وبيانات لا على الحدس فقط."},
+];
+
 // ─── 에너지 소모 문항 ─────────────────────────────────────────────────────────
 const DRAIN_Q = {
   ko:[
-    {id:"d1",domain:"social",text:"많은 사람이 있는 자리에 오래 있으면 지친다."},
-    {id:"d2",domain:"social",text:"처음 보는 사람과 대화를 나눠야 할 때 에너지가 소모된다."},
-    {id:"d3",domain:"social",text:"갈등 상황에서 감정적으로 대응해야 할 때 매우 힘들다."},
-    {id:"d4",domain:"social",text:"타인의 기대에 맞춰 행동해야 할 때 스트레스를 받는다."},
-    {id:"d5",domain:"operational",text:"반복적이고 단조로운 업무를 오래 하면 의욕이 떨어진다."},
-    {id:"d6",domain:"operational",text:"세세한 행정 업무나 서류 작업이 매우 번거롭게 느껴진다."},
-    {id:"d7",domain:"operational",text:"갑작스러운 변화나 예상치 못한 상황에 적응하는 것이 힘들다."},
-    {id:"d8",domain:"operational",text:"여러 일을 동시에 처리해야 할 때 집중력이 흐트러진다."},
-    {id:"d9",domain:"cognitive",text:"정답이 없는 모호한 상황에서 결정을 내려야 할 때 소모된다."},
-    {id:"d10",domain:"cognitive",text:"너무 많은 정보를 한꺼번에 처리해야 할 때 머리가 무거워진다."},
-    {id:"d11",domain:"cognitive",text:"창의적인 아이디어를 계속 내야 하는 상황이 부담스럽다."},
-    {id:"d12",domain:"cognitive",text:"완벽하게 해야 한다는 압박감이 나를 지치게 만든다."},
+    {id:"d1",domain:"social",text:"평일에 부업에 쓸 수 있는 시간이 하루 30분 이하인 날이 많다."},
+    {id:"d2",domain:"social",text:"퇴근 후나 집안일 후에는 새로운 일을 시작할 체력이 거의 남지 않는다."},
+    {id:"d3",domain:"social",text:"꾸준히 해야 한다는 부담이 생기면 쉽게 미루게 된다."},
+    {id:"d4",domain:"social",text:"부업을 하려면 가족, 직장, 생활 루틴과 충돌할 가능성이 크다."},
+    {id:"d5",domain:"operational",text:"웹사이트, 결제, 디자인, 편집, 자동화 도구를 세팅하는 것이 어렵게 느껴진다."},
+    {id:"d6",domain:"operational",text:"새로운 앱이나 AI 도구를 배우다가 막히면 금방 의욕이 떨어진다."},
+    {id:"d7",domain:"operational",text:"상품 등록, 상세페이지 작성, 파일 정리 같은 기술적·실무적 작업이 부담스럽다."},
+    {id:"d8",domain:"operational",text:"문제가 생겼을 때 검색해서 해결하거나 튜토리얼을 따라 하는 일이 익숙하지 않다."},
+    {id:"d9",domain:"cognitive",text:"내 얼굴이나 이름을 드러내고 홍보하는 것이 부담스럽다."},
+    {id:"d10",domain:"cognitive",text:"가격을 제안하거나 구매를 요청하는 상황이 불편하다."},
+    {id:"d11",domain:"cognitive",text:"댓글, 문의, 환불 요청 같은 고객 반응을 처리하는 것이 걱정된다."},
+    {id:"d12",domain:"cognitive",text:"사람들이 내 콘텐츠나 상품을 평가할까 봐 시작을 망설이게 된다."},
   ],
   en:[
     {id:"d1",domain:"social",text:"Being around large groups of people for a long time drains me."},
@@ -609,6 +704,81 @@ const DRAIN_Q = {
     {id:"d12",domain:"cognitive",text:"ضغط الكمال يُرهقني."},
   ],
 };
+
+DRAIN_Q.en = [
+  {id:"d1",domain:"social",text:"On many weekdays, I have 30 minutes or less available for a side hustle."},
+  {id:"d2",domain:"social",text:"After work or household responsibilities, I often have little energy left to start something new."},
+  {id:"d3",domain:"social",text:"When something requires consistency, I tend to postpone it."},
+  {id:"d4",domain:"social",text:"A side hustle may conflict with my family, job, or daily routine."},
+  {id:"d5",domain:"operational",text:"Setting up websites, payments, design, editing, or automation feels difficult."},
+  {id:"d6",domain:"operational",text:"When I get stuck while learning a new app or AI tool, I quickly lose motivation."},
+  {id:"d7",domain:"operational",text:"Product uploads, sales pages, and file organization feel technically or practically burdensome."},
+  {id:"d8",domain:"operational",text:"I am not used to searching for solutions or following tutorials when problems happen."},
+  {id:"d9",domain:"cognitive",text:"Promoting something with my face or name attached feels uncomfortable."},
+  {id:"d10",domain:"cognitive",text:"Suggesting a price or asking someone to buy feels uncomfortable."},
+  {id:"d11",domain:"cognitive",text:"Handling comments, questions, refunds, or customer reactions worries me."},
+  {id:"d12",domain:"cognitive",text:"I hesitate to start because people might judge my content or product."},
+];
+
+DRAIN_Q.ja = [
+  {id:"d1",domain:"social",text:"平日に副業へ使える時間が30分以下の日が多い。"},
+  {id:"d2",domain:"social",text:"仕事や家事の後、新しいことを始める体力がほとんど残っていない。"},
+  {id:"d3",domain:"social",text:"継続しなければならないと思うと、つい先延ばしにしやすい。"},
+  {id:"d4",domain:"social",text:"副業を始めると、家族、仕事、生活ルーティンと衝突しそうだ。"},
+  {id:"d5",domain:"operational",text:"サイト、決済、デザイン、編集、自動化ツールの設定が難しく感じる。"},
+  {id:"d6",domain:"operational",text:"新しいアプリやAIツールを学んでいて詰まると、すぐにやる気が下がる。"},
+  {id:"d7",domain:"operational",text:"商品登録、販売ページ作成、ファイル整理などの実務が負担に感じる。"},
+  {id:"d8",domain:"operational",text:"問題が起きたとき、検索して解決したりチュートリアルを追ったりすることに慣れていない。"},
+  {id:"d9",domain:"cognitive",text:"自分の顔や名前を出して宣伝することに抵抗がある。"},
+  {id:"d10",domain:"cognitive",text:"価格を提示したり購入をお願いしたりする場面が苦手だ。"},
+  {id:"d11",domain:"cognitive",text:"コメント、問い合わせ、返金依頼などの顧客反応を処理することが不安だ。"},
+  {id:"d12",domain:"cognitive",text:"自分のコンテンツや商品が評価されることを考えると始めるのをためらう。"},
+];
+
+DRAIN_Q.zh = [
+  {id:"d1",domain:"social",text:"很多工作日里，我能用于副业的时间不到30分钟。"},
+  {id:"d2",domain:"social",text:"下班或处理家务后，我常常没有精力开始新的事情。"},
+  {id:"d3",domain:"social",text:"一想到需要持续做，我就容易拖延。"},
+  {id:"d4",domain:"social",text:"做副业可能会和家庭、工作或日常节奏发生冲突。"},
+  {id:"d5",domain:"operational",text:"设置网站、支付、设计、剪辑或自动化工具让我觉得困难。"},
+  {id:"d6",domain:"operational",text:"学习新应用或AI工具时一旦卡住，我很快会失去动力。"},
+  {id:"d7",domain:"operational",text:"商品上传、详情页制作、文件整理等技术或实务工作让我感到负担。"},
+  {id:"d8",domain:"operational",text:"遇到问题时，我不太习惯搜索解决方案或跟着教程操作。"},
+  {id:"d9",domain:"cognitive",text:"用自己的脸或名字做推广让我感到不自在。"},
+  {id:"d10",domain:"cognitive",text:"提出价格或请求别人购买让我感到不舒服。"},
+  {id:"d11",domain:"cognitive",text:"处理评论、咨询、退款或客户反馈让我担心。"},
+  {id:"d12",domain:"cognitive",text:"想到别人会评价我的内容或产品，我就会犹豫要不要开始。"},
+];
+
+DRAIN_Q.es = [
+  {id:"d1",domain:"social",text:"Muchos días entre semana tengo 30 minutos o menos para dedicar a un negocio paralelo."},
+  {id:"d2",domain:"social",text:"Después del trabajo o responsabilidades del hogar, casi no me queda energía para empezar algo nuevo."},
+  {id:"d3",domain:"social",text:"Cuando algo requiere constancia, tiendo a posponerlo."},
+  {id:"d4",domain:"social",text:"Un negocio paralelo podría chocar con mi familia, trabajo o rutina diaria."},
+  {id:"d5",domain:"operational",text:"Configurar sitios web, pagos, diseño, edición o automatización me parece difícil."},
+  {id:"d6",domain:"operational",text:"Cuando me atasco aprendiendo una app o herramienta de IA, pierdo motivación rápidamente."},
+  {id:"d7",domain:"operational",text:"Subir productos, crear páginas de venta u organizar archivos me parece una carga técnica o práctica."},
+  {id:"d8",domain:"operational",text:"No estoy acostumbrado/a a buscar soluciones o seguir tutoriales cuando aparece un problema."},
+  {id:"d9",domain:"cognitive",text:"Promocionar algo mostrando mi cara o nombre me incomoda."},
+  {id:"d10",domain:"cognitive",text:"Proponer un precio o pedir que alguien compre me resulta incómodo."},
+  {id:"d11",domain:"cognitive",text:"Me preocupa manejar comentarios, preguntas, reembolsos o reacciones de clientes."},
+  {id:"d12",domain:"cognitive",text:"Dudo en empezar porque otras personas podrían juzgar mi contenido o producto."},
+];
+
+DRAIN_Q.ar = [
+  {id:"d1",domain:"social",text:"في كثير من أيام الأسبوع، لدي 30 دقيقة أو أقل للعمل الجانبي."},
+  {id:"d2",domain:"social",text:"بعد العمل أو مسؤوليات المنزل، غالباً لا تبقى لدي طاقة لبدء شيء جديد."},
+  {id:"d3",domain:"social",text:"عندما يتطلب الأمر الاستمرارية، أميل إلى التأجيل."},
+  {id:"d4",domain:"social",text:"قد يتعارض العمل الجانبي مع العائلة أو الوظيفة أو الروتين اليومي."},
+  {id:"d5",domain:"operational",text:"إعداد المواقع أو الدفع أو التصميم أو التحرير أو الأتمتة يبدو صعباً بالنسبة لي."},
+  {id:"d6",domain:"operational",text:"عندما أتعثر أثناء تعلم تطبيق جديد أو أداة ذكاء اصطناعي، أفقد الحماس بسرعة."},
+  {id:"d7",domain:"operational",text:"رفع المنتجات وكتابة صفحات البيع وتنظيم الملفات تبدو مهام تقنية أو عملية مرهقة."},
+  {id:"d8",domain:"operational",text:"لست معتاداً على البحث عن حلول أو اتباع الشروحات عندما تظهر مشكلة."},
+  {id:"d9",domain:"cognitive",text:"الترويج لشيء ما باسمي أو وجهي يجعلني غير مرتاح."},
+  {id:"d10",domain:"cognitive",text:"اقتراح سعر أو طلب الشراء من شخص ما أمر غير مريح لي."},
+  {id:"d11",domain:"cognitive",text:"أشعر بالقلق من التعامل مع التعليقات أو الأسئلة أو طلبات الاسترداد أو ردود العملاء."},
+  {id:"d12",domain:"cognitive",text:"أتردد في البدء لأن الناس قد يحكمون على المحتوى أو المنتج الذي أقدمه."},
+];
 
 function renderMarkdown(text) {
   return text
@@ -696,12 +866,12 @@ export default function App() {
     <div dir={t.dir} style={{minHeight:"100vh",background:"linear-gradient(135deg,#667eea,#764ba2)",display:"flex",alignItems:"center",justifyContent:"center",padding:"1.5rem",fontFamily:"'Segoe UI',sans-serif"}}>
       <div style={{background:"white",borderRadius:"1.5rem",padding:"2rem",width:"100%",maxWidth:"440px",boxShadow:"0 20px 60px rgba(0,0,0,0.2)"}}>
         <div style={{textAlign:"center",marginBottom:"1.5rem"}}>
-          <div style={{fontSize:"3rem",marginBottom:"0.5rem"}}>✨</div>
+          <div style={{fontSize:"3rem",marginBottom:"0.5rem"}}>💼</div>
           <h1 style={{fontSize:"1.4rem",fontWeight:900,color:"#1a1a2e",margin:"0 0 0.5rem"}}>{t.appTitle}</h1>
           <p style={{color:"#666",whiteSpace:"pre-line",lineHeight:1.6,fontSize:"0.95rem"}}>{t.appSubtitle}</p>
         </div>
         <div style={{display:"flex",flexDirection:"column",gap:"0.75rem",marginBottom:"1.5rem"}}>
-          {[{icon:"💪",label:t.sectionStrength,desc:t.sectionDesc1,bg:"#f0f4ff"},{icon:"🔋",label:t.sectionDrain,desc:t.sectionDesc2,bg:"#fff0f0"}].map((s,i)=>(
+          {[{icon:"💼",label:t.sectionStrength,desc:t.sectionDesc1,bg:"#f0f4ff"},{icon:"🚧",label:t.sectionDrain,desc:t.sectionDesc2,bg:"#fff0f0"}].map((s,i)=>(
             <div key={i} style={{background:s.bg,borderRadius:"1rem",padding:"1rem 1.2rem"}}>
               <div style={{fontWeight:700,marginBottom:"0.2rem"}}>{s.label}</div>
               <div style={{fontSize:"0.82rem",color:"#666"}}>{s.desc}</div>
@@ -817,7 +987,7 @@ export default function App() {
     <div dir={t.dir} style={{minHeight:"100vh",background:"linear-gradient(135deg,#667eea,#764ba2)",padding:"1.5rem 1rem",fontFamily:"'Segoe UI',sans-serif"}}>
       <div style={{maxWidth:"480px",margin:"0 auto"}}>
         <div style={{textAlign:"center",color:"white",marginBottom:"1.2rem"}}>
-          <div style={{fontSize:"2.5rem"}}>🏆</div>
+          <div style={{fontSize:"2.5rem"}}>💼</div>
           <h1 style={{fontSize:"1.3rem",fontWeight:800,margin:"0.4rem 0 0"}}>{t.resultTitle}</h1>
         </div>
 
